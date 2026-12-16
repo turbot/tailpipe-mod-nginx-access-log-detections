@@ -1,6 +1,6 @@
 # A Tailpipe mod: Powerpipe HCL (*.pp) and its docs. Nothing builds, and the mod has no tests yet.
-# The one check loads the mod with a released Powerpipe, pinned by version and checksum
-# (.claude/fleet/load-mod.sh says why it never uses the machine's own `powerpipe`).
+# The one check loads the mod as the PR test does: the newest Powerpipe release, checked against
+# its checksums.txt (.claude/fleet/load-mod.sh says why it never uses the machine's own `powerpipe`).
 
 never_run:
   # Releases: a pushed v* tag is the mod's release, and the Powerpipe hub lists it
