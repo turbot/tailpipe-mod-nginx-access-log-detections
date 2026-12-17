@@ -12,12 +12,10 @@ A Powerpipe mod, listed on the Powerpipe hub, with detections and a dashboard fo
 - A detection matches what it names and as little else as possible: a precise pattern is better than a broad one that floods the results.
 - The mod works with the released Powerpipe, Tailpipe and Nginx plugin, never only with a development build.
 - Names stay stable: a user's saved command, or link to a benchmark or detection, keeps working.
-- The mod keeps the same layout, naming and tags as the other Tailpipe detection mods.
 
 ## Not what we're building
 - Log collection, or a change to the table's columns: that is the Nginx plugin.
 - Alerts, schedules or notifications: Powerpipe and Flowpipe do that.
-- Detections for logs other than the Nginx access log: each log source has its own mod.
 
 ## Patches we don't want
 - A detection made quieter by dropping a case it should match, where the fix is a more precise pattern.
@@ -32,4 +30,3 @@ detections, benchmarks, dashboards, variables, docs, CI
   variable is a `variable` block, today only `database`. It waits whoever raised the issue, and an owner's go, or taking
   the hold off, lets it run as written. A detection added to, changed in or removed from an existing benchmark passes.
 - **Model.** Choose Opus for a new detection or a change to what a detection matches. Choose Sonnet for the rest: docs, titles and descriptions, a fix with a clear cause, and CI.
-- **Proof.** Every change shows the `load` check's output. When the issue gives sample log lines, the PR also shows the changed query's rows for them.
